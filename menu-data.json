@@ -1,0 +1,381 @@
+{
+  "settings": {
+    "restaurantName": "البِك",
+    "slogan": "ارتقِ بذوقك",
+    "heroTitle": "أهلاً بيك في",
+    "heroDescription": "اختار وجبتك المفضلة واستمتع بتجربة طعم مختلفة. بيتزا، وجبات، سندوتشات وعصائر… كلها في انتظارك.",
+    "contactPhone": "",
+    "whatsapp": "",
+    "address": "",
+    "workingHours": "",
+    "currency": "SDG",
+    "logo": "logo.jpg",
+    "primaryColor": "#eeb52e",
+    "backgroundColor": "#090909"
+  },
+  "categories": [
+    {
+      "id": "pizza",
+      "name": "بيتزا",
+      "description": "بيتزا وفطائر",
+      "icon": "fa-pizza-slice",
+      "active": true
+    },
+    {
+      "id": "meals",
+      "name": "الوجبات",
+      "description": "وجبات تشبعك",
+      "icon": "fa-burger",
+      "active": true
+    },
+    {
+      "id": "sandwiches",
+      "name": "سندوتشات",
+      "description": "اختيارات سريعة ولذيذة",
+      "icon": "fa-hotdog",
+      "active": true
+    },
+    {
+      "id": "juices",
+      "name": "العصائر",
+      "description": "مشروبات منعشة",
+      "icon": "fa-glass-water",
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category": "بيتزا",
+      "name": "بيتزا خضار",
+      "price": 15000,
+      "description": "خضار طازجة وجبنة ذائبة وصلصة البيتزا.",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 2,
+      "category": "بيتزا",
+      "name": "بيتزا فراخ",
+      "price": 15000,
+      "description": "قطع دجاج متبلة مع الجبنة والصلصة.",
+      "image": "https://images.unsplash.com/photo-1671106681075-5a7233268cbd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 3,
+      "category": "بيتزا",
+      "name": "بيتزا لحمة",
+      "price": 15000,
+      "description": "لحم متبل وجبنة بطعم غني.",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 4,
+      "category": "بيتزا",
+      "name": "بيتزا مارتدوني",
+      "price": 15000,
+      "description": "شرائح مارتدوني مع الجبنة والصلصة.",
+      "image": "https://images.unsplash.com/photo-1671106681075-5a7233268cbd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 5,
+      "category": "بيتزا",
+      "name": "بيتزا مارغريتا",
+      "price": 15000,
+      "description": "جبنة موزاريلا وطماطم ولمسة ريحان.",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 6,
+      "category": "بيتزا",
+      "name": "بيتزا مشكل",
+      "price": 17000,
+      "description": "تشكيلة متنوعة من الإضافات الشهية.",
+      "image": "https://images.unsplash.com/photo-1671106681075-5a7233268cbd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 7,
+      "category": "بيتزا",
+      "name": "بيتزا هوت دوق",
+      "price": 15000,
+      "description": "هوت دوق مع الجبنة وصلصة البيتزا.",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 8,
+      "category": "بيتزا",
+      "name": "فطيرة مصرية",
+      "price": 15000,
+      "description": "فطيرة مصرية مخبوزة بطعم مميز.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 9,
+      "category": "بيتزا",
+      "name": "فطيرة مصرية حلوة",
+      "price": 15000,
+      "description": "فطيرة حلوة لعشاق الطعم اللذيذ.",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 10,
+      "category": "الوجبات",
+      "name": "البك سندوتش",
+      "price": 21000,
+      "description": "سندوتش البِك المميز.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 11,
+      "category": "الوجبات",
+      "name": "بروست",
+      "price": 16000,
+      "description": "قطع دجاج مقرمشة.",
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 12,
+      "category": "الوجبات",
+      "name": "زنجر",
+      "price": 21000,
+      "description": "دجاج زنجر مقرمش مع الإضافات.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 13,
+      "category": "الوجبات",
+      "name": "شاورما عربي",
+      "price": 26000,
+      "description": "شاورما متبلة بطعم شرقي.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 14,
+      "category": "الوجبات",
+      "name": "فهيتا لحمة",
+      "price": 24000,
+      "description": "لحم فهيتا مع الخضار والصوص.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 15,
+      "category": "الوجبات",
+      "name": "كرسبي طلب",
+      "price": 22000,
+      "description": "قطع كرسبي مقرمشة.",
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 16,
+      "category": "سندوتشات",
+      "name": "سندوتش استريس",
+      "price": 16000,
+      "description": "سندوتش غني بالإضافات والصوص.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 17,
+      "category": "سندوتشات",
+      "name": "سندوتش بطاطس",
+      "price": 5000,
+      "description": "بطاطس شهية داخل خبز طازج.",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 18,
+      "category": "سندوتشات",
+      "name": "سندوتش بيرجر",
+      "price": 13000,
+      "description": "برجر مع الخس والجبنة والصوص.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 19,
+      "category": "سندوتشات",
+      "name": "سندوتش زنجر",
+      "price": 18000,
+      "description": "دجاج زنجر مقرمش داخل السندوتش.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 20,
+      "category": "سندوتشات",
+      "name": "سندوتش شاورما",
+      "price": 18000,
+      "description": "شاورما متبلة داخل خبز طازج.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 21,
+      "category": "سندوتشات",
+      "name": "سندوتش طعمية",
+      "price": 4000,
+      "description": "طعمية ساخنة في سندوتش خفيف.",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 22,
+      "category": "سندوتشات",
+      "name": "سندوتش فهيتا",
+      "price": 18000,
+      "description": "فهيتا متبلة مع الخضار.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 23,
+      "category": "سندوتشات",
+      "name": "سندوتش ميكس بطاطس سوري",
+      "price": 12000,
+      "description": "ميكس بطاطس سوري بطعم مميز.",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 24,
+      "category": "سندوتشات",
+      "name": "ميكس طعمية شبس",
+      "price": 6000,
+      "description": "خلطة طعمية وشبس في سندوتش.",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 25,
+      "category": "العصائر",
+      "name": "اناناس",
+      "price": 9000,
+      "description": "عصير أناناس منعش.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 26,
+      "category": "العصائر",
+      "name": "برتقال",
+      "price": 4500,
+      "description": "عصير برتقال منعش.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 27,
+      "category": "العصائر",
+      "name": "جوافة",
+      "price": 6000,
+      "description": "عصير جوافة بطعم طبيعي.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 28,
+      "category": "العصائر",
+      "name": "فراولة",
+      "price": 5000,
+      "description": "عصير فراولة بارد.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 29,
+      "category": "العصائر",
+      "name": "ليمون بالنعناع",
+      "price": 4000,
+      "description": "ليمون منعش مع النعناع.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 30,
+      "category": "العصائر",
+      "name": "ماء",
+      "price": 3000,
+      "description": "مياه للشرب.",
+      "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 31,
+      "category": "العصائر",
+      "name": "مانجو",
+      "price": 9000,
+      "description": "عصير مانجو غني.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 32,
+      "category": "العصائر",
+      "name": "موز",
+      "price": 6500,
+      "description": "عصير موز كريمي.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 33,
+      "category": "العصائر",
+      "name": "موهيتو",
+      "price": 6500,
+      "description": "مشروب موهيتو منعش.",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 34,
+      "category": "العصائر",
+      "name": "موهيتو بلوشلير",
+      "price": 6500,
+      "description": "موهيتو بلو منعش.",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 35,
+      "category": "العصائر",
+      "name": "مياه غازية",
+      "price": 4000,
+      "description": "مشروب غازي بارد.",
+      "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 36,
+      "category": "العصائر",
+      "name": "ميكس فاكهس",
+      "price": 9500,
+      "description": "مزيج فواكه منعش.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 37,
+      "category": "العصائر",
+      "name": "ميكس فواكه",
+      "price": 11000,
+      "description": "تشكيلة فواكه طازجة.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    }
+  ]
+}
