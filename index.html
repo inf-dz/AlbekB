@@ -70,13 +70,13 @@ function renderMenu(){
   const products=menuData.products.filter(p=>p.category===c.name&&p.active!==false);
   const buckets=new Map();
   products.forEach(p=>{
-   const m=p.name.match(/^(.*?)\\s+-\\s+(.+)$/);
+   const m=p.name.match(/^(.*?)\s+-\s+(.+)$/);
    const base=m?m[1].trim():p.name;
    const key=m?base:"__single__"+p.id;
    if(!buckets.has(key))buckets.set(key,[]);
    buckets.get(key).push({product:p,label:m?m[2].trim():""});
   });
-  const cards=[...buckets.values()].map(items=>items.length>1?{name:items[0].product.name.replace(/\\s+-\\s+.+$/,""),variants:items}:{name:items[0].product.name,variants:items});
+  const cards=[...buckets.values()].map(items=>items.length>1?{name:items[0].product.name.replace(/\s+-\s+.+$/,""),variants:items}:{name:items[0].product.name,variants:items});
   return `<section class="category-section" id="cat-${c.id}" data-category="${c.id}"><div class="category-title"><div class="icon"><i class="fa-solid ${c.icon||fallbackIcon[c.name]||"fa-utensils"}"></i></div><div><h2>${c.name}</h2><p>${c.description||""} · ${cards.length} أصناف</p></div></div><div class="menu-grid">${cards.map(card=>{
    const first=card.variants[0].product,groupId=variantGroups.length;
    variantGroups.push(card.variants);
@@ -94,7 +94,7 @@ function selectVariant(groupId,index,btn){
  card.querySelector(".variant-image").style.display="block";
  card.querySelector(".variant-image").src=p.image||"";
  card.querySelector(".variant-image").alt=p.name;
- card.querySelector(".variant-name").textContent=p.name.replace(/^.*?\\s+-\\s+/,"").trim()===p.name? p.name : p.name.replace(/\\s+-\\s+.+$/,"");
+ card.querySelector(".variant-name").textContent=p.name.replace(/\s+-\s+.+$/,"");
  card.querySelector(".variant-description").textContent=p.description||"";
  card.querySelector(".variant-price").textContent=Number(p.price).toLocaleString("en-US");
  card.querySelectorAll(".variant-btn").forEach(b=>b.classList.remove("selected"));btn.classList.add("selected");
