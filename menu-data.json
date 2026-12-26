@@ -74,72 +74,72 @@
   "products": [
     {
       "id": 1,
-      "category": "الفطائر المصرية",
       "name": "فطيرة فراخ - L",
-      "price": 16000,
+      "category": "الفطائر المصرية",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 2,
-      "category": "الفطائر المصرية",
       "name": "فطيرة فراخ - XL",
-      "price": 22000,
+      "category": "الفطائر المصرية",
+      "price": 26000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 3,
-      "category": "الفطائر المصرية",
       "name": "فطيرة لحمة - L",
-      "price": 16000,
+      "category": "الفطائر المصرية",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 4,
-      "category": "الفطائر المصرية",
       "name": "فطيرة لحمة - XL",
-      "price": 22000,
+      "category": "الفطائر المصرية",
+      "price": 26000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 5,
-      "category": "الفطائر المصرية",
       "name": "فطيرة مكس - L",
-      "price": 18000,
+      "category": "الفطائر المصرية",
+      "price": 20000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 6,
-      "category": "الفطائر المصرية",
       "name": "فطيرة مكس - XL",
-      "price": 24000,
+      "category": "الفطائر المصرية",
+      "price": 28000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 7,
-      "category": "الفطائر المصرية",
       "name": "فطيرة خضار - L",
-      "price": 12000,
+      "category": "الفطائر المصرية",
+      "price": 15000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 8,
-      "category": "الفطائر المصرية",
       "name": "فطيرة خضار - XL",
-      "price": 16000,
+      "category": "الفطائر المصرية",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
@@ -164,54 +164,54 @@
     },
     {
       "id": 11,
-      "category": "الفطائر المصرية",
       "name": "مصرية حلوة صغيرة",
-      "price": 26000,
+      "category": "الفطائر المصرية",
+      "price": 20000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 12,
-      "category": "الفطائر الشامية",
       "name": "فطيرة هوت دوق",
-      "price": 14000,
+      "category": "الفطائر الشامية",
+      "price": 17000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 13,
-      "category": "الفطائر الشامية",
       "name": "فطيرة فراخ",
-      "price": 16000,
+      "category": "الفطائر الشامية",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 14,
-      "category": "الفطائر الشامية",
       "name": "فطيرة لحمة",
-      "price": 16000,
+      "category": "الفطائر الشامية",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 15,
-      "category": "الفطائر الشامية",
       "name": "فطيرة مشكلة",
-      "price": 18000,
+      "category": "الفطائر الشامية",
+      "price": 20000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 16,
-      "category": "الفطائر الشامية",
       "name": "فطيرة البيك بي",
-      "price": 20000,
+      "category": "الفطائر الشامية",
+      "price": 22000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=82",
       "active": true
@@ -263,99 +263,99 @@
     },
     {
       "id": 22,
-      "category": "العصائر",
       "name": "موز - عادي",
-      "price": 5000,
+      "category": "العصائر",
+      "price": 7000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 23,
-      "category": "العصائر",
       "name": "موز - باللبن",
-      "price": 9000,
+      "category": "العصائر",
+      "price": 13000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 24,
-      "category": "العصائر",
       "name": "جوافة - عادي",
-      "price": 7000,
+      "category": "العصائر",
+      "price": 9000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 25,
-      "category": "العصائر",
       "name": "جوافة - باللبن",
-      "price": 9000,
+      "category": "العصائر",
+      "price": 13000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 26,
-      "category": "العصائر",
       "name": "فراولة - عادي",
-      "price": 7000,
+      "category": "العصائر",
+      "price": 9000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 27,
-      "category": "العصائر",
       "name": "فراولة - باللبن",
-      "price": 9000,
+      "category": "العصائر",
+      "price": 13000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 28,
-      "category": "العصائر",
       "name": "مانجو - عادي",
-      "price": 8000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 29,
       "category": "العصائر",
-      "name": "مانجو - باللبن",
       "price": 9000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
-      "id": 30,
+      "id": 29,
+      "name": "مانجو - باللبن",
       "category": "العصائر",
+      "price": 13000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 30,
       "name": "ميكس فاكهتين",
-      "price": 9500,
+      "category": "العصائر",
+      "price": 14000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 31,
-      "category": "العصائر",
       "name": "ميكس 3 فواكه",
-      "price": 11000,
+      "category": "العصائر",
+      "price": 15000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 32,
-      "category": "العصائر",
       "name": "موهيتو - وترميلون",
-      "price": 6500,
+      "category": "العصائر",
+      "price": 8500,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
@@ -380,27 +380,27 @@
     },
     {
       "id": 35,
-      "category": "العصائر",
       "name": "اناناس",
-      "price": 9000,
+      "category": "العصائر",
+      "price": 13000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 36,
-      "category": "العصائر",
       "name": "ليمون نعناع",
-      "price": 4000,
+      "category": "العصائر",
+      "price": 7000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 37,
-      "category": "العصائر",
       "name": "برتقال",
-      "price": 4500,
+      "category": "العصائر",
+      "price": 8000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82",
       "active": true
@@ -425,560 +425,569 @@
     },
     {
       "id": 40,
-      "category": "الطلبات",
       "name": "البك سندوتش",
-      "price": 21000,
+      "category": "الطلبات",
+      "price": 24000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 41,
-      "category": "الطلبات",
       "name": "شاورما عربي",
-      "price": 26000,
+      "category": "الطلبات",
+      "price": 28000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 42,
-      "category": "الطلبات",
       "name": "طلب كرسبي",
-      "price": 26000,
+      "category": "الطلبات",
+      "price": 28000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 43,
-      "category": "الطلبات",
       "name": "طلب زنجر",
-      "price": 24000,
+      "category": "الطلبات",
+      "price": 28000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 44,
-      "category": "الطلبات",
       "name": "طلب فاهيتا لحمة",
-      "price": 24000,
+      "category": "الطلبات",
+      "price": 28000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 45,
-      "category": "البيتزا",
       "name": "بيتزا خضار - S",
-      "price": 17000,
+      "category": "البيتزا",
+      "price": 20000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 46,
-      "category": "البيتزا",
       "name": "بيتزا خضار - M",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 47,
       "category": "البيتزا",
-      "name": "بيتزا خضار - L",
-      "price": 26000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 48,
-      "category": "البيتزا",
-      "name": "بيتزا خضار - XL",
-      "price": 40000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 49,
-      "category": "البيتزا",
-      "name": "بيتزا خضار - Family",
-      "price": 80000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 50,
-      "category": "البيتزا",
-      "name": "بيتزا خضار - big family",
-      "price": 130000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 51,
-      "category": "البيتزا",
-      "name": "بيتزا فراخ - S",
-      "price": 17000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 52,
-      "category": "البيتزا",
-      "name": "بيتزا فراخ - M",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 53,
-      "category": "البيتزا",
-      "name": "بيتزا فراخ - L",
-      "price": 26000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 54,
-      "category": "البيتزا",
-      "name": "بيتزا فراخ - XL",
-      "price": 40000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 55,
-      "category": "البيتزا",
-      "name": "بيتزا فراخ - Family",
-      "price": 80000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 56,
-      "category": "البيتزا",
-      "name": "بيتزا فراخ - big family",
-      "price": 130000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 57,
-      "category": "البيتزا",
-      "name": "بيتزا لحمة - S",
-      "price": 17000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 58,
-      "category": "البيتزا",
-      "name": "بيتزا لحمة - M",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 59,
-      "category": "البيتزا",
-      "name": "بيتزا لحمة - L",
-      "price": 26000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 60,
-      "category": "البيتزا",
-      "name": "بيتزا لحمة - XL",
-      "price": 40000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 61,
-      "category": "البيتزا",
-      "name": "بيتزا لحمة - Family",
-      "price": 80000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 62,
-      "category": "البيتزا",
-      "name": "بيتزا لحمة - big family",
-      "price": 130000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 63,
-      "category": "البيتزا",
-      "name": "بيتزا مارتديلا - S",
-      "price": 17000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 64,
-      "category": "البيتزا",
-      "name": "بيتزا مارتديلا - M",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 65,
-      "category": "البيتزا",
-      "name": "بيتزا مارتديلا - L",
-      "price": 26000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 66,
-      "category": "البيتزا",
-      "name": "بيتزا مارتديلا - XL",
-      "price": 40000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 67,
-      "category": "البيتزا",
-      "name": "بيتزا مارتديلا - Family",
-      "price": 80000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 68,
-      "category": "البيتزا",
-      "name": "بيتزا مارتديلا - big family",
-      "price": 130000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 69,
-      "category": "البيتزا",
-      "name": "بيتزا مارغريتا - S",
-      "price": 17000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 70,
-      "category": "البيتزا",
-      "name": "بيتزا مارغريتا - M",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 71,
-      "category": "البيتزا",
-      "name": "بيتزا مارغريتا - L",
-      "price": 26000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 72,
-      "category": "البيتزا",
-      "name": "بيتزا مارغريتا - XL",
-      "price": 40000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 73,
-      "category": "البيتزا",
-      "name": "بيتزا مارغريتا - Family",
-      "price": 80000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 74,
-      "category": "البيتزا",
-      "name": "بيتزا مارغريتا - big family",
-      "price": 130000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 75,
-      "category": "البيتزا",
-      "name": "بيتزا هوت دوق - S",
-      "price": 17000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 76,
-      "category": "البيتزا",
-      "name": "بيتزا هوت دوق - M",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 77,
-      "category": "البيتزا",
-      "name": "بيتزا هوت دوق - L",
-      "price": 26000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 78,
-      "category": "البيتزا",
-      "name": "بيتزا هوت دوق - XL",
-      "price": 40000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 79,
-      "category": "البيتزا",
-      "name": "بيتزا هوت دوق - Family",
-      "price": 80000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 80,
-      "category": "البيتزا",
-      "name": "بيتزا هوت دوق - big family",
-      "price": 130000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 81,
-      "category": "البيتزا",
-      "name": "بيتزا مشكل - S",
-      "price": 20000,
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
-      "active": true
-    },
-    {
-      "id": 82,
-      "category": "البيتزا",
-      "name": "بيتزا مشكل - M",
       "price": 25000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
-      "id": 83,
+      "id": 47,
+      "name": "بيتزا خضار - L",
       "category": "البيتزا",
-      "name": "بيتزا مشكل - L",
-      "price": 39000,
+      "price": 35000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
-      "id": 84,
+      "id": 48,
+      "name": "بيتزا خضار - XL",
       "category": "البيتزا",
-      "name": "بيتزا مشكل - XL",
-      "price": 49000,
+      "price": 50000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
-      "id": 85,
+      "id": 49,
+      "name": "بيتزا خضار - Family",
       "category": "البيتزا",
-      "name": "بيتزا مشكل - Family",
       "price": 90000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
-      "id": 86,
+      "id": 50,
+      "name": "بيتزا خضار - big family",
       "category": "البيتزا",
+      "price": 150000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 51,
+      "name": "بيتزا فراخ - S",
+      "category": "البيتزا",
+      "price": 20000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 52,
+      "name": "بيتزا فراخ - M",
+      "category": "البيتزا",
+      "price": 25000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 53,
+      "name": "بيتزا فراخ - L",
+      "category": "البيتزا",
+      "price": 35000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 54,
+      "name": "بيتزا فراخ - XL",
+      "category": "البيتزا",
+      "price": 50000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 55,
+      "name": "بيتزا فراخ - Family",
+      "category": "البيتزا",
+      "price": 90000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 56,
+      "name": "بيتزا فراخ - big family",
+      "category": "البيتزا",
+      "price": 150000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 57,
+      "name": "بيتزا لحمة - S",
+      "category": "البيتزا",
+      "price": 20000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 58,
+      "name": "بيتزا لحمة - M",
+      "category": "البيتزا",
+      "price": 25000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 59,
+      "name": "بيتزا لحمة - L",
+      "category": "البيتزا",
+      "price": 35000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 60,
+      "name": "بيتزا لحمة - XL",
+      "category": "البيتزا",
+      "price": 50000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 61,
+      "name": "بيتزا لحمة - Family",
+      "category": "البيتزا",
+      "price": 90000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 62,
+      "name": "بيتزا لحمة - big family",
+      "category": "البيتزا",
+      "price": 150000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 63,
+      "name": "بيتزا مارتديلا - S",
+      "category": "البيتزا",
+      "price": 20000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 64,
+      "name": "بيتزا مارتديلا - M",
+      "category": "البيتزا",
+      "price": 25000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 65,
+      "name": "بيتزا مارتديلا - L",
+      "category": "البيتزا",
+      "price": 35000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 66,
+      "name": "بيتزا مارتديلا - XL",
+      "category": "البيتزا",
+      "price": 50000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 67,
+      "name": "بيتزا مارتديلا - Family",
+      "category": "البيتزا",
+      "price": 90000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 68,
+      "name": "بيتزا مارتديلا - big family",
+      "category": "البيتزا",
+      "price": 150000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 69,
+      "name": "بيتزا مارغريتا - S",
+      "category": "البيتزا",
+      "price": 20000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 70,
+      "name": "بيتزا مارغريتا - M",
+      "category": "البيتزا",
+      "price": 25000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 71,
+      "name": "بيتزا مارغريتا - L",
+      "category": "البيتزا",
+      "price": 35000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 72,
+      "name": "بيتزا مارغريتا - XL",
+      "category": "البيتزا",
+      "price": 50000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 73,
+      "name": "بيتزا مارغريتا - Family",
+      "category": "البيتزا",
+      "price": 90000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 74,
+      "name": "بيتزا مارغريتا - big family",
+      "category": "البيتزا",
+      "price": 150000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 75,
+      "name": "بيتزا هوت دوق - S",
+      "category": "البيتزا",
+      "price": 20000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 76,
+      "name": "بيتزا هوت دوق - M",
+      "category": "البيتزا",
+      "price": 25000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 77,
+      "name": "بيتزا هوت دوق - L",
+      "category": "البيتزا",
+      "price": 35000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 78,
+      "name": "بيتزا هوت دوق - XL",
+      "category": "البيتزا",
+      "price": 50000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 79,
+      "name": "بيتزا هوت دوق - Family",
+      "category": "البيتزا",
+      "price": 90000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 80,
+      "name": "بيتزا هوت دوق - big family",
+      "category": "البيتزا",
+      "price": 150000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 81,
+      "name": "بيتزا مشكل - S",
+      "category": "البيتزا",
+      "price": 27000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 82,
+      "name": "بيتزا مشكل - M",
+      "category": "البيتزا",
+      "price": 35000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 83,
+      "name": "بيتزا مشكل - L",
+      "category": "البيتزا",
+      "price": 45000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 84,
+      "name": "بيتزا مشكل - XL",
+      "category": "البيتزا",
+      "price": 55000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 85,
+      "name": "بيتزا مشكل - Family",
+      "category": "البيتزا",
+      "price": 100000,
+      "description": "",
+      "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 86,
       "name": "بيتزا مشكل - big family",
-      "price": 130000,
+      "category": "البيتزا",
+      "price": 150000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1655673653787-b659d6a0165b?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 87,
-      "category": "السندوتشات",
       "name": "زنجر",
-      "price": 16000,
+      "category": "السندوتشات",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 88,
-      "category": "السندوتشات",
       "name": "بيرقر عادي",
-      "price": 13000,
+      "category": "السندوتشات",
+      "price": 15000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 89,
-      "category": "السندوتشات",
       "name": "بيرقر جامبو",
-      "price": 18000,
+      "category": "السندوتشات",
+      "price": 20000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 90,
-      "category": "السندوتشات",
       "name": "ساندوتش استريس",
-      "price": 16000,
+      "category": "السندوتشات",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 91,
-      "category": "السندوتشات",
       "name": "ساندوتش شاورما",
-      "price": 18000,
+      "category": "السندوتشات",
+      "price": 20000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 92,
-      "category": "السندوتشات",
       "name": "ساندوتش فاهيتا",
-      "price": 16000,
+      "category": "السندوتشات",
+      "price": 19000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 93,
-      "category": "السندوتشات",
       "name": "ساندوتش بطاطس سوري",
-      "price": 12000,
+      "category": "السندوتشات",
+      "price": 15000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 94,
-      "category": "السندوتشات",
       "name": "ساندوتش بطاطس",
-      "price": 5000,
+      "category": "السندوتشات",
+      "price": 7000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 95,
-      "category": "السندوتشات",
       "name": "ساندوتش طعمية",
-      "price": 4000,
+      "category": "السندوتشات",
+      "price": 5000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 96,
-      "category": "السندوتشات",
       "name": "ميكس طعمية وبطاطس",
-      "price": 6000,
+      "category": "السندوتشات",
+      "price": 10000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 97,
-      "category": "البروست",
       "name": "بروست قطعتين",
-      "price": 18000,
+      "category": "البروست",
+      "price": 24000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 98,
-      "category": "البروست",
       "name": "بروست 4 قطع",
-      "price": 35000,
+      "category": "البروست",
+      "price": 48000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 99,
-      "category": "البروست",
       "name": "بروست 6 قطع",
-      "price": 55000,
+      "category": "البروست",
+      "price": 72000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 100,
-      "category": "البروست",
       "name": "بروست 8 قطع",
-      "price": 75000,
+      "category": "البروست",
+      "price": 96000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
       "active": true
     },
     {
       "id": 101,
-      "category": "البروست",
       "name": "بروست جردل",
-      "price": 92000,
+      "category": "البروست",
+      "price": 120000,
       "description": "",
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=82",
+      "active": true
+    },
+    {
+      "id": 1798284491371,
+      "name": "فطيرة مصرية حلوة كبيرة",
+      "category": "الفطائر المصرية",
+      "price": 30000,
+      "description": "",
+      "image": "",
       "active": true
     }
   ]
