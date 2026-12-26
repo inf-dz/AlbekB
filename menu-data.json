@@ -989,6 +989,24 @@
       "description": "",
       "image": "",
       "active": true
+    },
+    {
+      "id": 1798297662118,
+      "name": "سندوتش كرسبي",
+      "category": "السندوتشات",
+      "price": 19000,
+      "description": "",
+      "image": "",
+      "active": true
+    },
+    {
+      "id": 1798297729316,
+      "name": "سندوتش هوت دوق",
+      "category": "السندوتشات",
+      "price": 14000,
+      "description": "",
+      "image": "",
+      "active": true
     }
   ]
 }
